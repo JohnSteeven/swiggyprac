@@ -1,0 +1,19 @@
+{
+  "name": "practice-swiggy-21",
+  "version": "1.0.0",
+  "description": "prac swiggy",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JohnSteeven/swiggyprac.git"
+  },
+  "author": "john",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JohnSteeven/swiggyprac/issues"
+  },
+  "homepage": "https://github.com/JohnSteeven/swiggyprac#readme"
+}
